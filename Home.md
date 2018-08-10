@@ -4,5 +4,5 @@
 - [Baseline](https://github.com/OpenCHS/jss/wiki/Baseline-Screenshots)
 - [Enrolment](https://github.com/OpenCHS/jss/wiki/Enrolment-Screenshots)
 - [Child Dashboard](https://github.com/OpenCHS/jss/wiki/Child-Dashboard-Screenshots)
-- [Anthrometry](https://github.com/OpenCHS/jss/wiki/Anthropometry-Assessment-Screenshots)
+- [Anthrometry](https://github.com/OpenCHS/jss/wiki/Screenshots#anthropometry-assessment)
 - [Phulwari Supervisor Dashboard](https://github.com/OpenCHS/jss/wiki/Phulwari-Supervisor-Dashboard-Screenshots)

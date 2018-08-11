@@ -23,8 +23,8 @@
 - When the phulwari supervisor completes a regular scheduled growth monitoring visit, within 3 days prior to the scheduled date, its treated as a regular visit and a visit for next month is scheduled.
 
 **Cancel scenario**
-- when a phulwari supervisor cancels a GM visit, the next visit should get scheduled on next x if the enrolment is active.
-Given when a phulwari supervisor cancels a GM visit, the next visit should not get scheduled if the enrolment is not active (person exited from program)
+- When a phulwari supervisor cancels a GM visit, the next visit gets scheduled on next x if the enrolment is active.
+- When a phulwari supervisor cancels a GM visit, the next visit does not get scheduled if the enrolment is not active (person exited from program)
 
 **Unplanned visit**
 - No scheduling happens on completion of unplanned visit.

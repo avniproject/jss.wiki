@@ -1,4 +1,4 @@
-# Welcome to the Openchs JSS Phulwari app wiki!
+# Openchs JSS Phulwari app wiki!
 ## Solutioning
 - [Visit scheduling](https://github.com/OpenCHS/jss/wiki/Visit-Scheduling)
 

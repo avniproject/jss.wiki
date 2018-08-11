@@ -39,4 +39,4 @@
 | 30             | 1-Jan-2018     | 30-Mar-2018    | Early visit completion | 28-Mar-2018    | 30-Apr-2018               |
 | 30             | 1-Jan-2018     | 30-Apr-2018    | Early visit completion | 25-Apr-2018    | 30-Apr-2018               |
 | 30             | 1-Jan-2018     | 30-Apr-2018    | Cancel visit           | -              | 30-May-2018               |
-| 30             | 1-Jan-2018     | 30-May-2018    | Unplanned visit        | 15-May-2018    | 30-May-2018               |
+| 30             | 1-Jan-2018     | 30-May-2018    | Unplanned visit        | 28-May-2018    | No new visit scheduled    |    

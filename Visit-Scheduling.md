@@ -6,6 +6,7 @@
 - There are days fixed by phulwari supervisor when they visit a particular phulwari. e.g Chatua phulwari 17th of every month.
 - The gap between 2 subsequent anthro assessment should be as similar as possible for data to be analysable.
 - Due to some conditions like supervisor on vacation or Sat/Sun or monsoon, the supervisor may do the visit prior to the scheduled date. This to be restricted to 3 days.
+- If a visit cannot be completed phulwari supervisor can cancel the visit, but subsequent visit should get scheduled
  
 
 ### Solutioning

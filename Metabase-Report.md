@@ -18,16 +18,152 @@ Following is the list of all the reports provided -
 
 ## All Children
 
+**Purpose of the report:** 
+
+**Title of Report in Metabase**: 
+
+**Columns (along with logic for columns except for the basic ones)**: 
+
+|Column|Description|
+|:--------|-----|
+|||
+|||
+|||
+|||
+
+**Filters:** 
+
+**Logic for data:** 
+
 ## Due Visits
+
+**Purpose of the report:** 
+
+**Title of Report in Metabase**: 
+
+**Columns (along with logic for columns except for the basic ones)**: 
+
+|Column|Description|
+|:--------|-----|
+|||
+|||
+|||
+|||
+
+**Filters:** 
+
+**Logic for data:** 
 
 ## Faltering ChildrenLine list of children - weight not taken
 
+**Purpose of the report:** 
+
+**Title of Report in Metabase**: 
+
+**Columns (along with logic for columns except for the basic ones)**: 
+
+|Column|Description|
+|:--------|-----|
+|||
+|||
+|||
+|||
+
+**Filters:** 
+
+**Logic for data:** 
+
 ## New children enrolled in Phulwari  in a month
+
+**Purpose of the report:** 
+
+**Title of Report in Metabase**: 
+
+**Columns (along with logic for columns except for the basic ones)**: 
+
+|Column|Description|
+|:--------|-----|
+|||
+|||
+|||
+|||
+
+**Filters:** 
+
+**Logic for data:** 
 
 ## Phulwari child weight gain (Enrolled Children)
 
+**Purpose of the report:** 
+
+**Title of Report in Metabase**: 
+
+**Columns (along with logic for columns except for the basic ones)**: 
+
+|Column|Description|
+|:--------|-----|
+|||
+|||
+|||
+|||
+
+**Filters:** 
+
+**Logic for data:** 
+
 ## Population Standard
+
+**Purpose of the report:** 
+
+**Title of Report in Metabase**: 
+
+**Columns (along with logic for columns except for the basic ones)**: 
+
+|Column|Description|
+|:--------|-----|
+|||
+|||
+|||
+|||
+
+**Filters:** 
+
+**Logic for data:** 
 
 ## Sync Report
 
+**Purpose of the report:** 
+
+**Title of Report in Metabase**: 
+
+**Columns (along with logic for columns except for the basic ones)**: 
+
+|Column|Description|
+|:--------|-----|
+|||
+|||
+|||
+|||
+
+**Filters:** 
+
+**Logic for data:** 
+
 ## Weight for Age Grade - Phulwari Children
+
+**Purpose of the report:** 
+
+**Title of Report in Metabase**: 
+
+**Columns (along with logic for columns except for the basic ones)**: 
+
+|Column|Description|
+|:--------|-----|
+|||
+|||
+|||
+|||
+
+**Filters:** 
+
+**Logic for data:** 

@@ -70,14 +70,14 @@ The purpose of this report is to provide a list to user with all the children fo
 |:--------|-----|
 |Name|Name of Child|
 |Age|Age of Child|
-|Enrolment Date||
-|Catchment||
-|Village||
-|Phulwari||
-|Gender||
-|Visit Type||
-|Visit Name||
-|IndividualId||
+|Enrolment Date|Date of Enrolment of child in the Phulwari|
+|Catchment|Name of Catchment|
+|Village|Name of Village of Phulwari|
+|Phulwari|Name of Phulwari the child is associated to|
+|Gender|Gender of Child|
+|Visit Type|Type of visit due(Albendazole/Anthropometry Assessment)|
+|Visit Name|Name of the visit due(Albendazole AUG/Albendazole FEB/Anthropometry Assessment) |
+|IndividualId|Syatem ID|
 
 **Filters:** 
 

@@ -155,12 +155,22 @@ Start Date:
 
 |Column|Description|
 |:--------|-----|
-|||
-|||
-|||
-|||
+|Catchment||
+|Phulwari||
+|Name of Individual||
+|Mother's Name||
+|Father's Name||
+|DOB||
+|Enrolled On||
+|Age at Enrolment||
+|First Height||
+|First Weight||
+|Exit Date||
+|IndividualId||
 
 **Filters:** 
+
+Start Date and End Date:
 
 **Logic for data:** 
 
@@ -174,12 +184,33 @@ Start Date:
 
 |Column|Description|
 |:--------|-----|
-|||
-|||
-|||
-|||
+|Catchment||
+|Village||
+|Phulwari||
+|Name||
+|Age||
+|DOB||
+|Gender||
+|Registration Date||
+|First Weight||
+|Recent Weight||
+|Last Weight taken||
+|Weight Gain||
+|First WFA Grade||
+|Recent WFA Grade||
+|First WFA Zscore||
+|Recent WFA Zscore||
+|First WFA Status||
+|Recent WFA status||
+|Enrolment Date||
+|Time since enrolment||
+|IndividualId||
 
 **Filters:** 
+
+Start Date and End date:
+
+Catchment:
 
 **Logic for data:** 
 

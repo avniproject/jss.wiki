@@ -22,35 +22,39 @@ Following is the list of all the reports provided -
 
 **Purpose of the report:** 
 
-**Title of Report in Metabase**: 
+The purpose of this report is to have all the information about all the children in the system(Enrolled in Phulwari, Exited from Phulwari, Registered in the system but not enrolled in the Phulwari yet).
+
+**Title of Report in Metabase**: [All Children](https://reporting.openchs.org/question/143)
 
 **Columns (along with logic for columns except for the basic ones)**: 
 
 |Column|Description|
 |:--------|-----|
-|Name||
-|Age||
-|Registration Date||
-|Enrolment Date||
-|Exit Date||
-|Catchment||
-|Village||
-|Phulwari||
-|Gender||
-|Time since enrolment||
-|Visit done||
-|Age>=6 months||
-|First Weight||
-|First WFA grade||
-|Last weight||
-|Last WFA grade||
-|IndividualId||
+|Name|Name of Child|
+|Age|Age of Child|
+|Registration Date|Date of registration for Child|
+|Enrolment Date|Date of enrolment in Phulwari for child (This will be empty if child never got enrolled in the Phulwari)|
+|Exit Date|Date when the child got exit from Phulwari(This date will be empty if the child is still in the Phulwari or never got enrolled in any Phulwari)|
+|Catchment|Name of Chatchment|
+|Village|Name of Village of Phulwari |
+|Phulwari|Name of Phulwari where the child is enrolled|
+|Gender|Gender of Child|
+|Time since enrolment|How may months/year back child got enrolled in the phulwari|
+|Visit done|How many GMP visits are done for the child till now|
+|Age>=6 months|(Yes or No) If the age of the baby is 6 months or more |
+|First Weight|First weight taken for the child|
+|First WFA grade|First WFA grade for the child|
+|Last weight|last weight taken for the child|
+|Last WFA grade|last WFA grade for the child|
+|IndividualId|System ID|
 
 **Filters:** 
 
 No Filter
 
 **Logic for data:** 
+
+This report has the list of all the children that are in the Phulwari program at any point of time or even got registered in the system(baseline is done but not enrolled in Phulwari).
 
 ## Due Visits
 

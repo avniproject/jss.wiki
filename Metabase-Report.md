@@ -165,83 +165,91 @@ This report takes all the cases where the weight has not been taken since the `S
 
 **Purpose of the report:** 
 
-**Title of Report in Metabase**: 
+This report shows all the new enrolment done in any Phulwari in a given month.
+
+**Title of Report in Metabase**: [New children enrolled in Phulwari in a month](https://reporting.openchs.org/question/150)
 
 **Columns (along with logic for columns except for the basic ones)**: 
 
 |Column|Description|
 |:--------|-----|
-|Catchment||
-|Phulwari||
-|Name of Individual||
-|Mother's Name||
-|Father's Name||
-|DOB||
-|Enrolled On||
-|Age at Enrolment||
-|First Height||
-|First Weight||
-|Exit Date||
-|IndividualId||
+|Catchment|Name of Catchment|
+|Phulwari|Name of Phulwari where the child is enrolled|
+|Name of Individual|Name of the Child|
+|Mother's Name|Name of the mother of child|
+|Father's Name|Name of the father of child|
+|DOB|Date of Birth of child|
+|Enrolled On|Date of enrolment of the child in Phulwari(OpenCHS system)|
+|Age at Enrolment|Age of child at the time of enrolment|
+|First Height|Height of child at the time of the first Anthropometry assessment|
+|First Weight|Weight of child at the time of the first Anthropometry assessment|
+|Exit Date|Date of exit (when the child got exited from the phulwari)|
+|IndividualId|System Id|
 
 **Filters:** 
 
-Start Date and End Date:
+Start Date and End Date: Select the start of month and end of the month in which the user wants to see the newly enrolled children.
 
 **Logic for data:** 
+
+This report takes the list of children that are enrolled in the `selected month` from the filter.
 
 ## Phulwari child weight gain (Enrolled Children)
 
 **Purpose of the report:** 
 
-**Title of Report in Metabase**: 
+This report is for tracking the weight gain of children enrolled in Phulwari.
+
+**Title of Report in Metabase**: [Phulwari child weight gain (Enrolled Children)](https://reporting.openchs.org/question/162)
 
 **Columns (along with logic for columns except for the basic ones)**: 
 
 |Column|Description|
 |:--------|-----|
-|Catchment||
-|Village||
-|Phulwari||
-|Name||
-|Age||
-|DOB||
-|Gender||
-|Registration Date||
-|First Weight||
-|Recent Weight||
-|Last Weight taken||
-|Weight Gain||
-|First WFA Grade||
-|Recent WFA Grade||
-|First WFA Zscore||
-|Recent WFA Zscore||
-|First WFA Status||
-|Recent WFA status||
-|Enrolment Date||
-|Time since enrolment||
-|IndividualId||
+|Catchment|Name of Catchment|
+|Village|Name of Village of Phulwari|
+|Phulwari|Name of Phulwari of Child|
+|Name|Name of Child|
+|Age|Age of Child|
+|DOB|Date of Birth of child|
+|Gender|Gender of Child|
+|Registration Date|Date of registration of the child in the system|
+|First Weight|First weight taken in the `selected date range`|
+|Recent Weight|Most recent weight taken in the `selected date range`|
+|Last Weight taken on|Date of last weight|
+|Weight Gain|Recent weight - First weight|
+|First WFA Grade|First WFA Grade in the `selected date range`|
+|Recent WFA Grade|Recent WFA grade in the `selected date range`|
+|First WFA Zscore|First WFA Zscore in the `selected date range`|
+|Recent WFA Zscore|Recent WFA Zscore in the `selected date range`|
+|First WFA Status|First WFA Status in the `selected date range`|
+|Recent WFA status|Recent WFA status in the `selected date range`|
+|Enrolment Date|Date of enrolment in the Phulwari program|
+|Time since enrolment|Time in month/year since enrollment|
+|IndividualId|Syatem Id|
 
 **Filters:** 
 
-Start Date and End date:
+Start Date and End date: Select the start and end date in which the user wants to see the weight gain for children.
 
-Catchment:
+Catchment: User can filter by catchments name.
 
 **Logic for data:** 
+
+This report takes the list of children that are in the system in the `selected date range` from the filter and shows their weight gain during the `selected date range`.
 
 ## Population Standard
 
 **Purpose of the report:** 
 
-**Title of Report in Metabase**: 
+**Title of Report in Metabase**: [Population Standard](https://reporting.openchs.org/question/156)
 
 **Columns (along with logic for columns except for the basic ones)**: 
 
 |Column|Description|
 |:--------|-----|
-|Age Group||
-|Total||
+|Age Group|Age group of children in months(0-6/6-12/12-18 etc.)|
+|Total|Total children enrolled in that age group|
 |< -3SD||
 |< -2SD||
 |Mean||

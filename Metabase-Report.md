@@ -91,67 +91,75 @@ It takes all the cases that are due for any visit(Monthly GMP or Albendazole) as
 
 **Purpose of the report:** 
 
-**Title of Report in Metabase**: 
+Purpose of the report is to have a list of all the falter children between two given dates. 
+
+**Title of Report in Metabase**: [Faltering Children](https://reporting.openchs.org/question/199)
 
 **Columns (along with logic for columns except for the basic ones)**: 
 
 |Column|Description|
 |:--------|-----|
-|Cathment||
-|Village||
-|Phulwari||
-|Full Name||
-|Age||
-|Gender||
-|Father's Name||
-|Recent Encounter date||
-|Recent WFA grade||
-|Recent WFA Zscore||
-|Recent WFA status||
-|Enrolment Date||
-|Time since Enrolment||
-|IndividualId||
+|Cathment|Name of Catchment|
+|Village|Name of Village of Phulwari|
+|Phulwari|Name of Phulwari where the child is enrolled|
+|Full Name|Name of the child|
+|Age|Age of the child|
+|Gender|Gender of the child|
+|Father's Name|Name of Father of the Child|
+|Recent Encounter date|Date of recent visit done|
+|Recent WFA grade|WFA grade of the child in recent visit|
+|Recent WFA Zscore|WFA Zscore of the child in recent visit|
+|Recent WFA status|WFA status of the child in recent visit|
+|Enrolment Date|Date of enrolment of the child in the system|
+|Time since Enrolment|For how many months/years child is enrolled in the Phulwari|
+|IndividualId|SystemId|
 
 **Filters:** 
 
-Start Date and End Date :
+Start Date and End Date: Date range in which the user wants to see the faltering children.
 
-Catchment name:
+Catchment name: User can filter the cases based on which catchment they belong to.
 
 **Logic for data:** 
+
+This report picks all the cases that were marked as Falter during the last Anthropometry Assessment visit in the given date range.
 
 ## Line list of children - weight not taken
 
 **Purpose of the report:** 
 
-**Title of Report in Metabase**: 
+This report is to get all the children list who have not weighed since a given date. For example: List of all the children whose weight has not taken since 01-Jan-19.
+
+**Title of Report in Metabase**: [Line list of Children - weight not taken](https://reporting.openchs.org/question/280)
 
 **Columns (along with logic for columns except for the basic ones)**: 
 
 |Column|Description|
 |:--------|-----|
-|Catchment||
-|Village||
-|Phulwari||
-|Full Name||
-|Mother's Name||
-|Father's Name||
-|DOB||
-|Age||
-|Gender||
-|Last weight taken date||
-|Time since last weight taken||
-|Registration Date||
-|Enrolment Date||
-|IndividualId||
+|Catchment|Name of catchment|
+|Village|Name of the village of Phulwari|
+|Phulwari|Name of Phulwari of the child |
+|Full Name|Name of Child|
+|Mother's Name|Name of the mother of child|
+|Father's Name|Name of the father of child|
+|DOB|Date of birth of child|
+|Age|Age of child|
+|Gender|Gender of child|
+|Last weight taken date|Date when the last time weight was taken for the child|
+|Time since last weight taken|Time in months since the weight was taken for the last time for the child|
+|Registration Date|date of registration of child|
+|Enrolment Date|date of enrolment of the child in Phulwari|
+|IndividualId|Syatem Id|
 
 **Filters:** 
 
-Catchment name:
+Catchment name: User can filter by the name of Catchment.
 
-Start Date:
+Start Date: This is the date since when user wants to know, the weight has not been taken for the children. This is a mandatory filter. User needs to select the date to see the data.
 
 **Logic for data:** 
+
+This report takes all the cases where the weight has not been taken since the `selected date` from the filter.
 
 ## New children enrolled in Phulwari  in a month
 

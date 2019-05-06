@@ -33,13 +33,13 @@ The purpose of this report is to have all the information about all the children
 |Name|Name of Child|
 |Age|Age of Child|
 |Registration Date|Date of registration in the system for Child|
-|Enrolment Date|Date of enrolment in Phulwari for child (This will be empty if child never got enrolled in the Phulwari)|
+|Enrolment Date|Date of enrolment in Phulwari for the child (This will be empty if the child never got enrolled in the Phulwari)|
 |Exit Date|Date when the child got exit from Phulwari(This date will be empty if the child is still in the Phulwari or never got enrolled in any Phulwari)|
 |Catchment|Name of Chatchment|
 |Village|Name of Village of Phulwari |
 |Phulwari|Name of Phulwari where the child is enrolled|
 |Gender|Gender of Child|
-|Time since enrolment|How may months/year back child got enrolled in the phulwari|
+|Time since enrolment|How many months/year back child got enrolled in the phulwari|
 |Visit done|How many GMP visits are done for the child till now|
 |Age>=6 months|(Yes or No) If the age of the baby is 6 months or more |
 |First Weight|First weight taken for the child|
@@ -269,46 +269,54 @@ At least enrolled for (months):
 
 **Purpose of the report:** 
 
-**Title of Report in Metabase**: 
+This report provides the data for each user that how much encounters/ enrolments/ registration they have synced from their devices.
+
+**Title of Report in Metabase**: [Sync Report](https://reporting.openchs.org/question/181)
 
 **Columns (along with logic for columns except for the basic ones)**: 
 
 |Column|Description|
 |:--------|-----|
-|UserID||
-|Individuals||
-|Enrolments||
-|Encounters||
+|UserID|Id of the user, this is username using this username user logs in the system|
+|Individuals|Number of individual registrations synced|
+|Enrolments|Number of enrolments synced|
+|Encounters|Number of encounters synced|
 
 **Filters:** 
 
-Start Date and End date:
+Start Date and End date: Select the start and end date in which the user wants to see the sync status of users of their organisation.
 
 **Logic for data:** 
+
+This report calculates the data of individual reg, program enrolment and total encounter synced in the `selected date range`.
 
 ## Weight for Age Grade - Phulwari Children
 
 **Purpose of the report:** 
 
-**Title of Report in Metabase**: 
+This report gives a consolidated number of total children in Phulwari and their weight grade.
+
+**Title of Report in Metabase**: [Weight For Age Grade-Phulwari Children](https://reporting.openchs.org/question/201)
 
 **Columns (along with logic for columns except for the basic ones)**: 
 
 |Column|Description|
 |:--------|-----|
-|Catchment||
-|Village||
-|Phulwari||
-|Grade 1||
-|Grade 2||
-|Grade 3||
-|Weight not Taken||
-|Total||
+|Catchment|Name of catchment|
+|Village|Name of Village of Phulwari|
+|Phulwari|Name of Phulwari of child|
+|Grade 1|Total number of children in Grade 1|
+|Grade 2|Total number of children in Grade 2|
+|Grade 3|Total number of children in Grade 3|
+|Weight not Taken|Total number of children, whose weight has not been taken in the selected date range|
+|Total|Toatl number of children enrolled in the Phulwari|
 
 **Filters:** 
 
-Select period:
+Select period: User can filter the date with the selected time period.
 
-Catchment:
+Catchment: User can filter the data by the catchment.
 
 **Logic for data:** 
+
+This report takes the data of all the children enrolled in the Phulwari in the selected period. and show the count based on their weight grade. 

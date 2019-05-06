@@ -9,7 +9,7 @@
 - [Anthrometry](https://github.com/OpenCHS/jss/wiki/Anthropometry-Assessment-Screenshots)
 - [Phulwari Supervisor Dashboard](https://github.com/OpenCHS/jss/wiki/Phulwari-Supervisor-Dashboard-Screenshots)
 
-## Metabase Reports 
+## [Metabase Report](https://github.com/OpenCHS/jss/wiki/Metabase-Report)
 **1.** All Children
 
 **2.** Due Visits

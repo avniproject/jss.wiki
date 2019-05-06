@@ -159,7 +159,7 @@ Start Date: This is the date since when user wants to know, the weight has not b
 
 **Logic for data:** 
 
-This report takes all the cases where the weight has not been taken since the `selected date` from the filter.
+This report takes all the cases where the weight has not been taken since the `Start date` from the filter.
 
 ## New children enrolled in Phulwari  in a month
 

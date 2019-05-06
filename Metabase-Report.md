@@ -44,8 +44,8 @@ The purpose of this report is to have all the information about all the children
 |Age>=6 months|(Yes or No) If the age of the baby is 6 months or more |
 |First Weight|First weight taken for the child|
 |First WFA grade|First WFA grade for the child|
-|Last weight|last weight taken for the child|
-|Last WFA grade|last WFA grade for the child|
+|Last weight|Last weight taken for the child|
+|Last WFA grade|Last WFA grade for the child|
 |IndividualId|System ID|
 
 **Filters:** 
@@ -60,14 +60,16 @@ This report has the list of all the children that are in the Phulwari program at
 
 **Purpose of the report:** 
 
-**Title of Report in Metabase**: 
+The purpose of this report is to provide a list to user with all the children for them any visit is due(GMP or Albendazole).
+
+**Title of Report in Metabase**: [Due Visits](https://reporting.openchs.org/question/291)
 
 **Columns (along with logic for columns except for the basic ones)**: 
 
 |Column|Description|
 |:--------|-----|
-|Name||
-|Age||
+|Name|Name of Child|
+|Age|Age of Child|
 |Enrolment Date||
 |Catchment||
 |Village||
@@ -79,9 +81,11 @@ This report has the list of all the children that are in the Phulwari program at
 
 **Filters:** 
 
-Visit Type:
+Visit Type: User can filter based on which visit is scheduled for the children.
 
 **Logic for data:** 
+
+It takes all the cases that are due for any visit(Monthly GMP or Albendazole) as of the date.
 
 ## Faltering Children
 

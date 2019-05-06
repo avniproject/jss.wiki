@@ -32,7 +32,7 @@ The purpose of this report is to have all the information about all the children
 |:--------|-----|
 |Name|Name of Child|
 |Age|Age of Child|
-|Registration Date|Date of registration for Child|
+|Registration Date|Date of registration in the system for Child|
 |Enrolment Date|Date of enrolment in Phulwari for child (This will be empty if child never got enrolled in the Phulwari)|
 |Exit Date|Date when the child got exit from Phulwari(This date will be empty if the child is still in the Phulwari or never got enrolled in any Phulwari)|
 |Catchment|Name of Chatchment|

@@ -4,7 +4,9 @@ Following is the list of all the reports provided -
 
 2. [Due Visits](https://github.com/OpenCHS/jss/wiki/Metabase-Report#due-visits)
 
-3. [Faltering ChildrenLine list of children - weight not taken](https://github.com/OpenCHS/jss/wiki/Metabase-Report#faltering-childrenline-list-of-children---weight-not-taken)
+3. Faltering Children
+
+4.  list of children - weight not taken
 
 4. [New children enrolled in Phulwari  in a month](https://github.com/OpenCHS/jss/wiki/Metabase-Report#new-children-enrolled-in-phulwari--in-a-month)
 
@@ -54,7 +56,26 @@ Following is the list of all the reports provided -
 
 **Logic for data:** 
 
-## Faltering ChildrenLine list of children - weight not taken
+## Faltering Children
+
+**Purpose of the report:** 
+
+**Title of Report in Metabase**: 
+
+**Columns (along with logic for columns except for the basic ones)**: 
+
+|Column|Description|
+|:--------|-----|
+|||
+|||
+|||
+|||
+
+**Filters:** 
+
+**Logic for data:** 
+
+## Line list of children - weight not taken
 
 **Purpose of the report:** 
 

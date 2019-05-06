@@ -224,12 +224,20 @@ Catchment:
 
 |Column|Description|
 |:--------|-----|
-|||
-|||
-|||
-|||
+|Age Group||
+|Total||
+|< -3SD||
+|< -2SD||
+|Mean||
+|SD||
 
 **Filters:** 
+
+Catchment:
+
+As of Date:
+
+At least enrolled for (months):
 
 **Logic for data:** 
 
@@ -243,12 +251,14 @@ Catchment:
 
 |Column|Description|
 |:--------|-----|
-|||
-|||
-|||
-|||
+|UserID||
+|Individuals||
+|Enrolments||
+|Encounters||
 
 **Filters:** 
+
+Start Date and End date:
 
 **Logic for data:** 
 
@@ -262,11 +272,19 @@ Catchment:
 
 |Column|Description|
 |:--------|-----|
-|||
-|||
-|||
-|||
+|Catchment||
+|Village||
+|Phulwari||
+|Grade 1||
+|Grade 2||
+|Grade 3||
+|Weight not Taken||
+|Total||
 
 **Filters:** 
+
+Select period:
+
+Catchment:
 
 **Logic for data:** 

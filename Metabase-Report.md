@@ -28,12 +28,27 @@ Following is the list of all the reports provided -
 
 |Column|Description|
 |:--------|-----|
-|||
-|||
-|||
-|||
+|Name||
+|Age||
+|Registration Date||
+|Enrolment Date||
+|Exit Date||
+|Catchment||
+|Village||
+|Phulwari||
+|Gender||
+|Time since enrolment||
+|Visit done||
+|Age>=6 months||
+|First Weight||
+|First WFA grade||
+|Last weight||
+|Last WFA grade||
+|IndividualId||
 
 **Filters:** 
+
+No Filter
 
 **Logic for data:** 
 
@@ -47,12 +62,20 @@ Following is the list of all the reports provided -
 
 |Column|Description|
 |:--------|-----|
-|||
-|||
-|||
-|||
+|Name||
+|Age||
+|Enrolment Date||
+|Catchment||
+|Village||
+|Phulwari||
+|Gender||
+|Visit Type||
+|Visit Name||
+|IndividulaId||
 
 **Filters:** 
+
+Visit Type:
 
 **Logic for data:** 
 

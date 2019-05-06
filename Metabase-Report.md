@@ -71,7 +71,7 @@ No Filter
 |Gender||
 |Visit Type||
 |Visit Name||
-|IndividulaId||
+|IndividualId||
 
 **Filters:** 
 
@@ -89,12 +89,26 @@ Visit Type:
 
 |Column|Description|
 |:--------|-----|
-|||
-|||
-|||
-|||
+|Cathment||
+|Village||
+|Phulwari||
+|Full Name||
+|Age||
+|Gender||
+|Father's Name||
+|Recent Encounter date||
+|Recent WFA grade||
+|Recent WFA Zscore||
+|Recent WFA status||
+|Enrolment Date||
+|Time since Enrolment||
+|IndividualId||
 
 **Filters:** 
+
+Start Date and End Date :
+
+Catchment name:
 
 **Logic for data:** 
 
@@ -108,12 +122,26 @@ Visit Type:
 
 |Column|Description|
 |:--------|-----|
-|||
-|||
-|||
-|||
+|Catchment||
+|Village||
+|Phulwari||
+|Full Name||
+|Mother's Name||
+|Father's Name||
+|DOB||
+|Age||
+|Gender||
+|Last weight taken date||
+|Time since last weight taken||
+|Registration Date||
+|Enrolment Date||
+|IndividualId||
 
 **Filters:** 
+
+Catchment name:
+
+Start Date:
 
 **Logic for data:** 
 
